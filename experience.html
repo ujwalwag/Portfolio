@@ -425,30 +425,7 @@
         <div class="section-head reveal" style="margin-bottom:2rem">
           <p class="eyebrow">Career</p>
           <h1>Experience</h1>
-        </div>
-        <div class="story reveal" style="margin-bottom:2.5rem">
-          <div class="prose">
-            <p>
-              My path into robotics was not a straight line, and I have stopped apologising for that.
-              Electronics and instrumentation taught me control theory before I ever wrote a ROS node.
-              Two years at ThoughtWorks taught me how software actually ships &mdash; VR one quarter,
-              Terraform pipelines the next. A year managing a building site taught me that a schedule
-              is a technical document.
-            </p>
-            <p>
-              Then the master's at Buffalo, a research post building simulation-first rovers, and now
-              the job that has taught me the most: keeping a real autonomous fleet alive on a campus
-              where nothing is a controlled environment.
-            </p>
-          </div>
-          <div class="story-aside">
-            <p class="eyebrow">What carried over</p>
-            <p>
-              Diagnostics from Amazon support. Delivery discipline from ThoughtWorks. Coordinating
-              contractors turns out to be good practice for coordinating a fleet, a vendor and a
-              firmware rollout in the same week.
-            </p>
-          </div>
+          <p class="lede" style="margin-top:1rem">From electronics and software to keeping an autonomous robot fleet running.</p>
         </div>
       </div>
     </section>
@@ -469,14 +446,22 @@
                 <div class="tl-logo"><img src="assets/robot-com-logo.webp" alt="Robot.com logo" loading="lazy" decoding="async" /></div>
                 <div style="flex:1 1 auto; min-width:0">
                   <h3 class="role-title">Robotics Operations &amp; Maintenance Analyst</h3>
-                  <p class="role-org">Robot.com Holdings, Inc. &mdash; Norfolk, VA</p>
-                  <p class="role-dates">Sep 2026 &mdash; Present &middot; Autonomous fleet operations</p>
+                  <p class="role-org">Robot.com &mdash; Norfolk, VA</p>
+                  <p class="role-dates">Sep 2026 &mdash; Present</p>
+                  <h4 class="points-head">Engineering</h4>
                   <ul class="points">
-                  <li>Developing an improved collision detection model for the Kiwibot delivery fleet, engineering features from IMU and multi-sensor ROS bag data to raise detection accuracy from 89% to a 95% target, with requirements drawn from root-cause analysis that matched physical damage on field incidents against telemetry logs.</li>
-                  <li>Built an edge computer vision inspection system on Raspberry Pi 4 with a camera module that analyzes live video of robots entering and leaving the depot to automatically flag damage and health issues, replacing manual checks; also designed a cabin-mounted cup holder accessory in CAD for rapid prototyping.</li>
-                  <li>Led the zero-to-one launch of autonomous delivery on campus, integrating Grubhub across 12+ dining partners and scaling the Robot.com fleet from 15 to 20 robots in one month, and built analytics dashboards and leadership reports tracking order volume, fleet utilization and delivery SLA performance.</li>
-                  <li>Cut average delivery time 27% (56 to 41 min) by analyzing route and telemetry data, fixing map drop-off errors, and getting the autonomy provider to resolve routing blind spots.</li>
-                  <li>Diagnosed and repaired sensor, compute, networking and drivetrain faults (depth and teleop cameras, routers, suspension, wheel alignment), escalating to remote engineering and QC; standardized spare-parts inventory and part codes across 18+ storage bins, and wrote SOPs, testing protocols and safety advisories for on-site and teleop teams.</li>
+                    <li>Developing an improved collision detection model for the Kiwibot delivery fleet, engineering features from IMU and multi-sensor ROS bag data to raise detection accuracy from 89% to a 95% target, with requirements drawn from root-cause analysis that matched physical damage on field incidents against telemetry logs.</li>
+                    <li>Built an edge computer vision inspection system on Raspberry Pi 4 with a camera module that analyzes live video of robots entering and leaving the depot to automatically flag damage and health issues, replacing manual checks; also designed a cabin-mounted cup holder accessory in CAD for rapid prototyping.</li>
+                  </ul>
+                  <h4 class="points-head">Operations</h4>
+                  <ul class="points">
+                    <li>Deployed an autonomous delivery fleet on campus from zero to one, integrating Grubhub ordering across 12+ dining partners and scaling from 15 to 20 robots in one month; built telemetry dashboards to monitor order throughput, fleet utilization and delivery SLA compliance.</li>
+                    <li>Reduced mean delivery time 27% (56 to 41 min) through route and telemetry analysis, correcting drop-off coordinate errors in the navigation map and isolating routing blind spots for the autonomy provider to resolve.</li>
+                  </ul>
+                  <h4 class="points-head">Maintenance</h4>
+                  <ul class="points">
+                    <li>Performed component-level fault isolation and repair across the sensing (depth and teleop cameras), compute, networking (onboard routers) and drivetrain (suspension, wheel alignment) subsystems, escalating unresolved faults to remote engineering and QC.</li>
+                    <li>Implemented a standardized part-coding and spares inventory system across 18+ storage bins, and authored SOPs, hardware test protocols and safety advisories for on-site technicians and teleoperators.</li>
                   </ul>
                   <ul class="chips" style="margin-top:.9rem">
                   <li class="chip">ROS</li>
@@ -499,7 +484,7 @@
                 <div style="flex:1 1 auto; min-width:0">
                   <h3 class="role-title">Software Developer <span class="role-qual">(Volunteer)</span></h3>
                   <p class="role-org">Community Dreams Foundation</p>
-                  <p class="role-dates">Nov 2025 &mdash; Aug 2026 &middot; UAV simulation pipelines</p>
+                  <p class="role-dates">Nov 2025 &mdash; Aug 2026</p>
                   <ul class="points">
                   <li>Built simulation pipelines for the foundation's UAV in Gazebo and ROS, so flights could be rehearsed and sensor payloads validated before anything went airborne.</li>
                   <li>Modelled the airframe and its sensors in simulation, and wired the telemetry path through to the ground station.</li>
@@ -525,7 +510,7 @@
                 <div style="flex:1 1 auto; min-width:0">
                   <h3 class="role-title">Research Assistant</h3>
                   <p class="role-org">WINGS Lab, SUNY Buffalo</p>
-                  <p class="role-dates">Jan 2025 &mdash; Jul 2025 &middot; Simulation-first autonomous rovers</p>
+                  <p class="role-dates">Jan 2025 &mdash; Jul 2025</p>
                   <ul class="points">
                   <li>Developed ROS 2 autonomous rover systems with a simulation-first approach, integrating Gazebo, RViz, ros2_control and Nav2 for navigation and control.</li>
                   <li>Designed a dashboard for supervisory control and monitoring, covering teleoperation, rover and arm interaction, and real-time visualisation of robot state and sensor data.</li>
@@ -548,7 +533,7 @@
                 <div style="flex:1 1 auto; min-width:0">
                   <h3 class="role-title">Software Developer</h3>
                   <p class="role-org">ThoughtWorks Technologies</p>
-                  <p class="role-dates">Oct 2022 &mdash; Dec 2023 &middot; VR, front-end and infrastructure</p>
+                  <p class="role-dates">Oct 2022 &mdash; Dec 2023</p>
                   <ul class="points">
                   <li><strong>VR POC, Innovation Labs:</strong> immersive VR environments for fashion retail in Unity3D and Blender, with Three.js interaction, deployed to Meta Oculus Quest 2.</li>
                   <li><strong>Polaris:</strong> a responsive React front-end for an internal asset tracking system.</li>
@@ -572,7 +557,7 @@
                 <div style="flex:1 1 auto; min-width:0">
                   <h3 class="role-title">Software Developer <span class="role-qual">(Intern)</span></h3>
                   <p class="role-org">Innodatatics</p>
-                  <p class="role-dates">Jan 2022 &mdash; Apr 2022 &middot; Recommendation systems</p>
+                  <p class="role-dates">Jan 2022 &mdash; Apr 2022</p>
                   <ul class="points">
                   <li>Built a personalised job recommendation system using collaborative filtering and scikit-learn.</li>
                   <li>Visualised market trends with Matplotlib and Seaborn.</li>
@@ -595,7 +580,7 @@
                 <div style="flex:1 1 auto; min-width:0">
                   <h3 class="role-title">Project Manager</h3>
                   <p class="role-org">Casa De Aura</p>
-                  <p class="role-dates">Jan 2020 &mdash; Dec 2021 &middot; Family real estate venture</p>
+                  <p class="role-dates">Jan 2020 &mdash; Dec 2021</p>
                   <ul class="points">
                   <li>Managed end-to-end execution of a residential development, coordinating electricians, builders and plumbing teams.</li>
                   <li>Oversaw approvals, permits, vendor onboarding, budgeting and scheduling under local regulation.</li>
@@ -617,7 +602,7 @@
                 <div style="flex:1 1 auto; min-width:0">
                   <h3 class="role-title">Device &amp; Alexa Support Associate</h3>
                   <p class="role-org">Amazon Development Centre</p>
-                  <p class="role-dates">Sep 2019 &mdash; Dec 2019 &middot; Multi-tier technical support</p>
+                  <p class="role-dates">Sep 2019 &mdash; Dec 2019</p>
                   <ul class="points">
                   <li>Delivered multi-tier support for Alexa-enabled devices, diagnosing hardware, software and connectivity faults.</li>
                   <li>Ran root cause analysis on recurring problems, improving resolution efficiency.</li>
@@ -638,7 +623,7 @@
                 <div style="flex:1 1 16rem; min-width:0">
                   <h3 class="role-title">Freelance Web Developer</h3>
                   <p class="role-org">3dotsfarm</p>
-                  <p class="role-dates">Jun 2026 &mdash; Aug 2026 &middot; Farmstay site, rural Maharashtra</p>
+                  <p class="role-dates">Jun 2026 &mdash; Aug 2026</p>
                   <ul class="points">
                   <li>Designed and shipped the public site for a working farmstay, covering stays, workshops, farm produce, recipes and a blog.</li>
                   <li>Built the booking system end to end &mdash; a validated date-range request form backed by an authenticated API route, so enquiries reach the owners directly instead of a platform taking a commission per stay.</li>
@@ -667,7 +652,7 @@
                 <div style="flex:1 1 auto; min-width:0">
                   <h3 class="role-title">Founder</h3>
                   <p class="role-org">Boids</p>
-                  <p class="role-dates">2026 &mdash; Present &middot; Early stage</p>
+                  <p class="role-dates">2026 &mdash; Present</p>
                   <ul class="points">
                   <li>Early stage, and quiet about it for now. Details once it stops falling over.</li>
                   </ul>
